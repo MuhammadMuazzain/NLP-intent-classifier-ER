@@ -1,6 +1,6 @@
 ## State-of-the-Art NLU Engine for intent classification and entity recognition using RASA 3.0.6  conversational AI platform
 
-The NLU engine built using RASA opens ource platform is highly flexible and customizable.  You can create your own NLP pipeline as per your need. The NLU engine runs on top of open source RASA NLU core that provides range of configuration that meet most of your NLP needs. You can take a look at how to configure your own pipeline [here][url1]
+The NLU engine built using RASA opens ource platform is highly flexible and customizable.  You can create your own NLP pipeline as per your need. The NLU engine runs on top of open source RASA NLU core that provides range of configuration that meet most of your NLP needs. .
 
 Based on my experience DIET classifier seems to be much faster to train, accurate and serves to find both intent and entities.
 
